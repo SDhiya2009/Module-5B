@@ -17,8 +17,35 @@ To create and display a **DataFrame** using the **Pandas** library in Python fro
 ---
 
 ## 💻 Program
-Add code here
+```
+import pandas as pd
+
+# Dictionary containing column data (each list must have the same length)
+data = {
+    "Name": ["Aarav", "Diya", "Rohan", "Meera"],
+    "Subject": ["Math", "Physics", "Chemistry", "Biology"],
+    "Score": [88, 92, 79, 95],
+}
+
+# Custom row index labels
+row_labels = ["Row1", "Row2", "Row3", "Row4"]
+
+# Create DataFrame with custom row labels
+df = pd.DataFrame(data, index=row_labels)
+
+# Display the DataFrame
+print("DataFrame with Custom Row Index Labels:")
+print(df)
+```
 
 ## Output
-
+```
+DataFrame with Custom Row Index Labels:
+       Name    Subject  Score
+Row1  Aarav       Math     88
+Row2   Diya    Physics     92
+Row3  Rohan  Chemistry     79
+Row4  Meera    Biology     95
+```
 ## Result
+The Pandas program successfully creates a DataFrame from the given dictionary using pd.DataFrame() and applies custom row index labels via the index parameter before displaying the table.
