@@ -1,7 +1,7 @@
 # # NumPy Program: Find Indices Where Elements in Array x are Greater Than or Equal to Corresponding Elements in Array y
 
 ## 🎯 Aim
-To write a Python program using **NumPy** that finds the indices where elements in array `x` are greater than or equal to their corresponding elements in array `y`.
+The NumPy program successfully reads a 2D array from the user and sorts each column independently in ascending order using np.sort() with axis=0.
 
 ## 🧠 Algorithm
 1. **Import NumPy**: Import the NumPy library.
@@ -13,9 +13,25 @@ To write a Python program using **NumPy** that finds the indices where elements 
 5. **Print Indices**: Print the indices where the condition holds true.
 
 ## 🧾 Program
+```
+import numpy as np
 
-Add code here
+x = np.array([10, 4, 25, 8, 15])
+y = np.array([10, 7, 12, 8, 20])
+
+indices = np.where(x >= y)[0]
+
+print("Array x:", x)
+print("Array y:", y)
+print("Indices where x >= y:", indices)
+```
+
 
 ## Output
-
+```
+Array x: [10  4 25  8 15]
+Array y: [10  7 12  8 20]
+Indices where x >= y: [0 2 3]
+```
 ## Result
+The NumPy program successfully compares corresponding elements of arrays x and y using x >= y and finds the matching indices ([0 2 3]) using np.where(x >= y)[0].
